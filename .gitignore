@@ -1,0 +1,7 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local app logs & history
+jobs_history.json
+logs/
